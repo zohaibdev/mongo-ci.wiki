@@ -1,4 +1,4 @@
-# MongoDB Installation and configuration
+## MongoDB Installation and configuration
 
 I take mongodb latest library from official mongodb site, if you wanted to install mongodb latest version so run this command on your root directory: composer require mongodb/mongodb
 
@@ -41,7 +41,7 @@ Get Data
 `}`
 
 
-####Insert Data
+Insert Data
 
 `$mongo = $this->mongo_db->getConn();`
 
